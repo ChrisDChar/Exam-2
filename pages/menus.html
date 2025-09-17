@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exam-2</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+        <nav class="bg-[#BB2339] fixed w-full z-20 top-0 start-0">
+        <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+
+            <a href="../index.html" class="flex items-center space-x-3 rtl:space-x-reverse">
+                <img src="../images/Logo.png" class="h-8" alt="EaTurkish Logo">
+            </a>
+
+            <div class="flex items-center space-x-6">
+                <div class="items-center justify-between hidden w-full md:flex md:w-auto md:order-1" id="navbar-sticky">
+                    <ul class="flex flex-col bg-[#BB2339] p-4 md:p-0 mt-4 font-medium rounded-lg md:space-x-4  rtl:space-x-reverse md:flex-row md:mt-0">
+                        <li>
+                            <a href="./menus.html" class="block py-2 px-3 text-white rounded-sm hover:text-gray-200 transition-colors duration-500" aria-current="page">Menu</a>
+                        </li>
+                        <li>
+                            <a href="./news.html" class="block py-2 px-3 text-white rounded-sm hover:text-gray-200 transition-colors duration-500">News</a>
+                        </li>
+                        <li>
+                            <a href="./about.html" class="block py-2 px-3 text-white rounded-sm hover:text-gray-200 transition-colors duration-500">About Us</a>
+                        </li>
+                        <li>
+                            <a href="./contact.html" class="block py-2 px-3 text-white rounded-sm hover:text-gray-200 transition-colors duration-500">Contact Us</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="flex md:order-2 space-x-3 md:space-x-0 rtl:space-x-reverse">
+                    <button type="button" class="text-white bg-[#BB2339] border border-white hover:text-black hover:bg-white focus:ring-4 font-medium rounded-full text-sm px-8 py-2 text-center cursor-pointer transition-colors duration-500">Log In</button>
+                    <button data-collapse-toggle="navbar-sticky" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-500 rounded-lg md:hidden hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-600" aria-controls="navbar-sticky" aria-expanded="false">
+                        <span class="sr-only">Open main menu</span>
+                        <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
+                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 1h15M1 7h15M1 13h15"/>
+                        </svg>
+                    </button>
+                </div>
+        </div>
+    </nav>
+
+    <section class="container mx-auto px-4 py-20">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+
+            <div class="bg-[#BB2339] text-white p-6 rounder-2xl md-col-span-1">
+                <h2 class="text-xl font-semibold mb-6">Our Regular Menu Pack</h2>
+
+                <div class="flex flex-col space-y-3">
+                    <button type="button" class="border text-white border-[#FFFFFF] hover:bg-[#FFFFFF] hover:text-black focus:ring-4 font-medium rounded-full text-sm px-8 py-2 text-center cursor-pointer transition-colors duration-500">All</button>
+                    <button type="button" class="border text-white border-[#FFFFFF] hover:bg-[#FFFFFF] hover:text-black focus:ring-4 font-medium rounded-full text-sm px-8 py-2 text-center cursor-pointer transition-colors duration-500">Kebabs</button>
+                    <button type="button" class="border text-white border-[#FFFFFF] hover:bg-[#FFFFFF] hover:text-black focus:ring-4 font-medium rounded-full text-sm px-8 py-2 text-center cursor-pointer transition-colors duration-500">Pides</button>
+                    <button type="button" class="border text-white border-[#FFFFFF] hover:bg-[#FFFFFF] hover:text-black focus:ring-4 font-medium rounded-full text-sm px-8 py-2 text-center cursor-pointer transition-colors duration-500">Burgers</button>
+                    <button type="button" class="border text-white border-[#FFFFFF] hover:bg-[#FFFFFF] hover:text-black focus:ring-4 font-medium rounded-full text-sm px-8 py-2 text-center cursor-pointer transition-colors duration-500">Other Dishes</button>
+                    <button type="button" class="border text-white border-[#FFFFFF] hover:bg-[#FFFFFF] hover:text-black focus:ring-4 font-medium rounded-full text-sm px-8 py-2 text-center cursor-pointer transition-colors duration-500">Sides</button>
+                    <button type="button" class="border text-white border-[#FFFFFF] hover:bg-[#FFFFFF] hover:text-black focus:ring-4 font-medium rounded-full text-sm px-8 py-2 text-center cursor-pointer transition-colors duration-500">Drinks</button>
+                    <button type="button" class="border text-white border-[#FFFFFF] hover:bg-[#FFFFFF] hover:text-black focus:ring-4 font-medium rounded-full text-sm px-8 py-2 text-center cursor-pointer transition-colors duration-500">Desserts</button>
+                    <button type="button" class="border text-white border-[#FFFFFF] hover:bg-[#FFFFFF] hover:text-black focus:ring-4 font-medium rounded-full text-sm px-8 py-2 text-center cursor-pointer transition-colors duration-500">Meal Deals</button>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                <div class="border rounded-lg text-center">
+                    <img class="object-contain mx-auto mb-2" src="../images/Regular-1.png" alt="regular1">
+                    <h3 class="font-medium">Barbecue Shish kebab Shashlik Skewer</h3>
+                    <p class="text-[#BB2339] font-medium">$12.00</p>
+                </div>
+
+                <div class="border rounded-lg text-center">
+                    <img class="object-contain mx-auto mb-2" src="../images/Regular-1.png" alt="regular1">
+                    <h3 class="font-medium">Barbecue Shish kebab Shashlik Skewer</h3>
+                    <p class="text-[#BB2339] font-medium">$12.00</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+            <div class="relative z-10 -mt-10 -mb-30">
+        <div class="max-w-screen-xl mx-auto bg-[#BB2339] text-white rounded-lg shadow-lg px-8 py-12 text-center">
+            <h4 class="text-md font-semibold uppercase mb-4">Newsletter</h4>
+            <h2 class="text-2xl md:text-4xl font-semibold mb-4">Subscribe to Our Newsletter</h2>
+            <p class="text-sm mb-10">And never miss latest Updates!</p>
+
+            <form class="flex flex-col md:flex-row items-center justify-center gap-4">
+                <input class="w-full md:w-120 px-5 py-3 rounded-full text-black " type="email" placeholder="Email Address">
+                <button type="button" class="text-white bg-[#BB2339] border border-white hover:text-black hover:bg-white focus:ring-4 font-medium rounded-full text-sm px-5 py-3 text-center cursor-pointer transition-colors duration-500">Subscribe</button>
+            </form>
+        </div>
+    </div>
+
+        <footer class="bg-[#BB2339] text-white mt-10 py-25">
+        <div class="container mx-auto px-5">
+            <div class="flex flex-col md:flex-row justify-center items-center gap-20 md:gap-40 text-center md:text-left">
+
+                <div>
+                    <h3 class="text-lg font-semibold mb-3">Contact Us</h3>
+                    <p class="pb-3">9 W 53rd St, London, NY 10019, UK</p>
+                    <p class="pb-3">+1 212-344-1230</p>
+                    <p>+1 212-555-1230</p>
+                </div>
+
+                <div class="flex flex-col items-center">
+                    <img src="../images/Logo.png" alt="Logo">
+                    <p class="text-sm text-center my-5">"The best way to find yourself is to lose yourself in the service of others.”</p>
+                    <div class="flex space-x-4">
+                        <a href="#"><img src="../images/f_facebook.png" alt="facebook"></a>
+                        <a href="#"><img src="../images/f_twitter.png" alt="twitter"></a>
+                        <a href="#"><img src="../images/f_instagram.png" alt="instagram"></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-lg font-semibold mb-3">Working Hours</h3>
+                    <p class="mb-3">Monday-Friday:<br> 08:00 am-12:00 am</p>
+                    <p class="mb-3">Saturday-Sunday:<br> 07:00am-11:00 pm</p>
+                </div>
+            </div>
+
+            <div class="mt-8 text-center text-sm">
+                <p>2022 Pop online. All Rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+    </body>
+</html>
